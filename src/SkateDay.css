@@ -1,0 +1,18 @@
+.skate-titulo {
+    font-family: "Gliker";
+    padding-left: 4%;
+}
+
+.skate-info {
+    font-family: 'Montserrat';
+    max-width: 650px;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+.texto-skate {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 5%;
+}

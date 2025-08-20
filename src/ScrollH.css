@@ -1,0 +1,32 @@
+.horizontal-scroll-container {
+    display: flex;
+    flex-wrap: nowrap;
+    width: 300vw;
+    height: 100vh;
+    overflow-x: hidden;
+    scroll-snap-type: x mandatory;
+}
+
+.horizontal-scroll-container .section {
+    flex-shrink: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    scroll-snap-align: start;
+    font-size: 3rem;
+    color: white;
+}
+
+.horizontal-scroll-container .section.surf-day {
+    background-image: url('https://bodegagarzon.com/wp-content/uploads/2018/03/surf-uruguay-800x438.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.horizontal-scroll-container .section.skate-day {
+    background-image: url('https://i.imgur.com/UqVk6e6.jpeg');
+    background-position: center;
+    background-size: cover;
+}

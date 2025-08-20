@@ -1,0 +1,56 @@
+.texto-general {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 5%;
+}
+
+.evento-titulo {
+    font-family: 'Gliker';
+    font-size: 2rem;
+    display: flex;
+    justify-content: flex-start;
+    gap: 1rem;
+    padding-left: 4%;
+
+}
+
+.evento-texto {
+    font-family: 'Montserrat';
+    max-width: 650px;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+.letra {
+    display: inline-block;
+}
+
+.letra:nth-child(1) {
+    transform: rotate(-7deg) translateY(-6px);
+}
+
+.letra:nth-child(2) {
+    transform: rotate(19deg) translateX(2.8px);
+}
+
+.letra:nth-child(3) {
+    transform: rotate(7deg) translateY(10px);
+}
+
+.letra:nth-child(4) {
+    transform: rotate(-9deg) translateY(9px);
+}
+
+.letra:nth-child(5) {
+    transform: rotate(9deg) translateY(-7px);
+}
+
+.letra:nth-child(6) {
+    transform: rotate(4deg) translateY(3px);
+}
+
+.letra:nth-child(7) {
+    transform: rotate(2deg) translateY(-5px);
+}

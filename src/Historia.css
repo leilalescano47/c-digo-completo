@@ -1,0 +1,153 @@
+.historia-section {
+  min-height: 150vh;
+  position: relative;
+  background: #fff;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  box-shadow: inset 5px -20px 70px 0px rgba(0, 0, 0, 0.612);
+}
+
+.historia-title {
+  font-family: "Gliker", sans-serif;
+  font-size: 2rem;
+  position: fixed;
+  top: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+  text-align: center;
+  width: 90%;
+  max-width: 800px;
+}
+
+.historia-content-wrapper {
+  position: sticky;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  padding: 0 2rem;
+  flex-wrap: nowrap;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.historia-text {
+  font-size: 1.2rem;
+  font-family: 'Montserrat';
+  width: 40%;
+  line-height: 1.4;
+  text-align: justify;
+}
+
+.historia-image {
+  width: 700px;
+  max-width: 100%;
+  border-radius: 1rem;
+  height: auto;
+}
+
+
+@media (max-width: 768px) {
+  .historia-section {
+    min-height: auto;
+    padding: 2rem 1rem;
+    box-shadow: none;
+    justify-content: flex-start;
+    gap: 1.5rem;
+  }
+
+   :root,
+  html,
+  body {
+    box-shadow: none !important;
+  }
+
+  .historia-title {
+    font-size: 1.5rem;
+    position: relative;
+    top: 0;
+    left: auto;
+    transform: none;
+    width: 100%;
+    margin: 0;
+    text-align: center;
+  }
+
+  .historia-content-wrapper {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 0 1rem;
+    position: relative;
+    top: 0;
+    transform: none;
+    width: 100%;
+    align-items: center;
+  }
+
+  .historia-text {
+    width: 100%;
+    font-size: 1rem;
+    line-height: 1.4;
+    text-align: justify;
+    margin: 0;
+  }
+
+  .historia-image {
+    width: 90%;
+    max-width: 400px;
+    height: auto;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .historia-section {
+    min-height: auto;
+    padding: 2rem 1rem;
+    box-shadow: none;
+    justify-content: flex-start;
+    gap: 1.5rem;
+  }
+
+  .historia-title {
+    font-size: 1.5rem;
+    position: relative;
+    top: 0;
+    left: auto;
+    transform: none;
+    width: 100%;
+    margin: 0;
+    text-align: center;
+  }
+
+  .historia-content-wrapper {
+    gap: 1.5rem;
+    padding: 0 1rem;
+    display: flex !important;
+    flex-direction: column !important;
+    position: relative;
+    top: 0;
+    transform: none;
+    width: 100%;
+    align-items: center;
+  }
+
+  .historia-text {
+    width: 100%;
+    font-size: 1rem;
+    line-height: 1.4rem;
+    text-align: justify;
+    margin: 0;
+  }
+
+  .historia-image {
+    width: 90%;
+    max-width: 400px;
+    height: auto;
+  }
+}

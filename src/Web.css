@@ -1,0 +1,26 @@
+.web-text-container {
+  color: black;
+  max-width: 650px;
+  padding: 0 2rem;
+  text-align: right;
+}
+
+.web-section {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  text-align: right;
+  padding-top: 20vh;
+  padding-right: 0;
+}
+
+.web-title {
+  font-family: 'Gliker';
+  font-size: 2rem;
+}
+
+.web-text {
+  font-family: 'Montserrat';
+}
